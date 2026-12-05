@@ -1,0 +1,14 @@
+{
+  "name": "vnf-assay-knowledge",
+  "private": true,
+  "type": "module",
+  "description": "What Assay users learn in operation, shared back: languages, checks made from local tools, data adapters.",
+  "license": "CC-BY-4.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "format": "node scripts/check.mjs format"
+  }
+}

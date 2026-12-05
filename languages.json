@@ -1,0 +1,1712 @@
+{
+  "schema": "vnf-assay-knowledge-languages/1.0.0",
+  "note": "The languages Assay knows, by id: the extensions and file names that mark them, the files that show a project uses them, and the layer they belong to. A check made from a local tool may name only these languages and these features. Kept sorted by id.",
+  "features": [
+    "format",
+    "lint",
+    "types",
+    "complexity",
+    "coverage",
+    "structure",
+    "dup",
+    "tests",
+    "security",
+    "motion",
+    "other"
+  ],
+  "languages": [
+    {
+      "id": "abap",
+      "name": "ABAP",
+      "ext": [
+        ".abap"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 1,
+      "group": null
+    },
+    {
+      "id": "ada",
+      "name": "Ada",
+      "ext": [
+        ".adb",
+        ".ads"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 7,
+      "group": null
+    },
+    {
+      "id": "apex",
+      "name": "Apex",
+      "ext": [
+        ".cls"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 8,
+      "group": null
+    },
+    {
+      "id": "asciidoc",
+      "name": "AsciiDoc",
+      "ext": [
+        ".adoc"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "all",
+      "kind": "docs",
+      "ink": 2,
+      "group": null
+    },
+    {
+      "id": "assembly",
+      "name": "Assembly",
+      "ext": [
+        ".asm",
+        ".s"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 8,
+      "group": null
+    },
+    {
+      "id": "astro",
+      "name": "Astro",
+      "ext": [
+        ".astro"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "fe",
+      "kind": "code",
+      "ink": 4,
+      "group": null
+    },
+    {
+      "id": "autohotkey",
+      "name": "AutoHotkey",
+      "ext": [
+        ".ahk"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "ops",
+      "kind": "code",
+      "ink": 5,
+      "group": null
+    },
+    {
+      "id": "awk",
+      "name": "Awk",
+      "ext": [
+        ".awk"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "ops",
+      "kind": "code",
+      "ink": 7,
+      "group": null
+    },
+    {
+      "id": "bash",
+      "name": "Shell (bash)",
+      "ext": [
+        ".sh",
+        ".bash"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "ops",
+      "kind": "code",
+      "ink": 5,
+      "group": "bash"
+    },
+    {
+      "id": "batch",
+      "name": "Batchfile",
+      "ext": [
+        ".bat",
+        ".cmd"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "ops",
+      "kind": "code",
+      "ink": 4,
+      "group": null
+    },
+    {
+      "id": "bicep",
+      "name": "Bicep",
+      "ext": [
+        ".bicep"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "ops",
+      "kind": "build",
+      "ink": 3,
+      "group": null
+    },
+    {
+      "id": "blade",
+      "name": "Blade",
+      "ext": [
+        ".blade.php"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "fe",
+      "kind": "tpl",
+      "ink": 5,
+      "group": null
+    },
+    {
+      "id": "cairo",
+      "name": "Cairo",
+      "ext": [
+        ".cairo"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 3,
+      "group": null
+    },
+    {
+      "id": "clojure",
+      "name": "Clojure",
+      "ext": [
+        ".clj",
+        ".cljs"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 5,
+      "group": null
+    },
+    {
+      "id": "cmake",
+      "name": "CMake",
+      "ext": [
+        ".cmake"
+      ],
+      "names": [
+        "CMakeLists.txt"
+      ],
+      "markers": [],
+      "layer": "ops",
+      "kind": "build",
+      "ink": 5,
+      "group": null
+    },
+    {
+      "id": "cobol",
+      "name": "COBOL",
+      "ext": [
+        ".cbl",
+        ".cob"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 5,
+      "group": null
+    },
+    {
+      "id": "coffeescript",
+      "name": "CoffeeScript",
+      "ext": [
+        ".coffee"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "fe",
+      "kind": "code",
+      "ink": 8,
+      "group": null
+    },
+    {
+      "id": "common-lisp",
+      "name": "Common Lisp",
+      "ext": [
+        ".lisp"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 8,
+      "group": null
+    },
+    {
+      "id": "configuration",
+      "name": "Config (nginx, .env, proto…)",
+      "ext": [
+        ".conf",
+        ".hcl",
+        ".prisma",
+        ".proto",
+        ".service",
+        ".tmpl",
+        ".env"
+      ],
+      "names": [],
+      "markers": [
+        "nginx.conf",
+        ".env"
+      ],
+      "layer": "ops",
+      "kind": "data",
+      "ink": 4,
+      "group": "configuration"
+    },
+    {
+      "id": "cpp",
+      "name": "C / C++",
+      "ext": [
+        ".c",
+        ".cc",
+        ".cpp",
+        ".cxx",
+        ".h",
+        ".hh",
+        ".hpp",
+        ".hxx"
+      ],
+      "names": [],
+      "markers": [
+        "CMakeLists.txt"
+      ],
+      "layer": "be",
+      "kind": "code",
+      "ink": 6,
+      "group": "cpp"
+    },
+    {
+      "id": "crystal",
+      "name": "Crystal",
+      "ext": [
+        ".cr"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 2,
+      "group": null
+    },
+    {
+      "id": "csv",
+      "name": "CSV",
+      "ext": [
+        ".csv"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "all",
+      "kind": "data",
+      "ink": 8,
+      "group": null
+    },
+    {
+      "id": "cuda",
+      "name": "Cuda",
+      "ext": [
+        ".cu"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 8,
+      "group": null
+    },
+    {
+      "id": "cue",
+      "name": "CUE",
+      "ext": [
+        ".cue"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "ops",
+      "kind": "data",
+      "ink": 1,
+      "group": null
+    },
+    {
+      "id": "cypher",
+      "name": "Cypher",
+      "ext": [
+        ".cypher"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "db",
+      "kind": "data",
+      "ink": 3,
+      "group": null
+    },
+    {
+      "id": "d",
+      "name": "D",
+      "ext": [
+        ".d"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 1,
+      "group": null
+    },
+    {
+      "id": "dart",
+      "name": "Dart / Flutter",
+      "ext": [
+        ".dart"
+      ],
+      "names": [],
+      "markers": [
+        "pubspec.yaml"
+      ],
+      "layer": "fe",
+      "kind": "code",
+      "ink": 6,
+      "group": null
+    },
+    {
+      "id": "dhall",
+      "name": "Dhall",
+      "ext": [
+        ".dhall"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "ops",
+      "kind": "data",
+      "ink": 2,
+      "group": null
+    },
+    {
+      "id": "dockerfile",
+      "name": "Dockerfile",
+      "ext": [],
+      "names": [
+        "Dockerfile",
+        "Dockerfile.*",
+        "*.Dockerfile"
+      ],
+      "markers": [],
+      "layer": "ops",
+      "kind": "build",
+      "ink": 7,
+      "group": "dockerfile"
+    },
+    {
+      "id": "dotnet",
+      "name": ".NET (C#, F#, VB)",
+      "ext": [
+        ".cs",
+        ".csx",
+        ".csproj",
+        ".fsproj",
+        ".vbproj",
+        ".razor",
+        ".sln",
+        ".slnx"
+      ],
+      "names": [],
+      "markers": [
+        "global.json",
+        "Directory.Build.props"
+      ],
+      "layer": "be",
+      "kind": "code",
+      "ink": 3,
+      "group": "dotnet"
+    },
+    {
+      "id": "elisp",
+      "name": "Emacs Lisp",
+      "ext": [
+        ".el"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 1,
+      "group": null
+    },
+    {
+      "id": "elixir",
+      "name": "Elixir",
+      "ext": [
+        ".ex",
+        ".exs"
+      ],
+      "names": [],
+      "markers": [
+        "mix.exs"
+      ],
+      "layer": "be",
+      "kind": "code",
+      "ink": 7,
+      "group": null
+    },
+    {
+      "id": "elm",
+      "name": "Elm",
+      "ext": [
+        ".elm"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "fe",
+      "kind": "code",
+      "ink": 5,
+      "group": null
+    },
+    {
+      "id": "erb",
+      "name": "ERB",
+      "ext": [
+        ".erb"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "fe",
+      "kind": "tpl",
+      "ink": 4,
+      "group": null
+    },
+    {
+      "id": "erlang",
+      "name": "Erlang",
+      "ext": [
+        ".erl"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 6,
+      "group": null
+    },
+    {
+      "id": "fish",
+      "name": "fish",
+      "ext": [
+        ".fish"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "ops",
+      "kind": "code",
+      "ink": 3,
+      "group": null
+    },
+    {
+      "id": "fortran",
+      "name": "Fortran",
+      "ext": [
+        ".f90",
+        ".f"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 4,
+      "group": null
+    },
+    {
+      "id": "gettext",
+      "name": "Gettext",
+      "ext": [
+        ".po",
+        ".pot"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "all",
+      "kind": "data",
+      "ink": 5,
+      "group": null
+    },
+    {
+      "id": "gleam",
+      "name": "Gleam",
+      "ext": [
+        ".gleam"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 4,
+      "group": null
+    },
+    {
+      "id": "glsl",
+      "name": "GLSL",
+      "ext": [
+        ".glsl",
+        ".frag"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "fe",
+      "kind": "shader",
+      "ink": 5,
+      "group": null
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "ext": [
+        ".go"
+      ],
+      "names": [],
+      "markers": [
+        "go.mod",
+        "go.sum"
+      ],
+      "layer": "be",
+      "kind": "code",
+      "ink": 6,
+      "group": "go"
+    },
+    {
+      "id": "graphql",
+      "name": "GraphQL",
+      "ext": [
+        ".graphql",
+        ".gql"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "data",
+      "ink": 5,
+      "group": null
+    },
+    {
+      "id": "groovy",
+      "name": "Groovy",
+      "ext": [
+        ".groovy",
+        ".gradle"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 3,
+      "group": null
+    },
+    {
+      "id": "hack",
+      "name": "Hack",
+      "ext": [
+        ".hack"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 1,
+      "group": null
+    },
+    {
+      "id": "haml",
+      "name": "Haml",
+      "ext": [
+        ".haml"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "fe",
+      "kind": "tpl",
+      "ink": 3,
+      "group": null
+    },
+    {
+      "id": "handlebars",
+      "name": "Handlebars",
+      "ext": [
+        ".hbs"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "fe",
+      "kind": "tpl",
+      "ink": 8,
+      "group": null
+    },
+    {
+      "id": "haskell",
+      "name": "Haskell",
+      "ext": [
+        ".hs"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 3,
+      "group": null
+    },
+    {
+      "id": "hcl",
+      "name": "HCL",
+      "ext": [
+        ".hcl"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "ops",
+      "kind": "data",
+      "ink": 1,
+      "group": "configuration"
+    },
+    {
+      "id": "hlsl",
+      "name": "HLSL",
+      "ext": [
+        ".hlsl"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "fe",
+      "kind": "shader",
+      "ink": 6,
+      "group": null
+    },
+    {
+      "id": "ini",
+      "name": "INI",
+      "ext": [
+        ".ini",
+        ".cfg"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "all",
+      "kind": "data",
+      "ink": 7,
+      "group": null
+    },
+    {
+      "id": "java-kotlin",
+      "name": "Java / Kotlin",
+      "ext": [
+        ".java",
+        ".kt",
+        ".kts"
+      ],
+      "names": [],
+      "markers": [
+        "pom.xml",
+        "build.gradle"
+      ],
+      "layer": "be",
+      "kind": "code",
+      "ink": 8,
+      "group": "java-kotlin"
+    },
+    {
+      "id": "javascript-typescript",
+      "name": "JavaScript / TypeScript",
+      "ext": [
+        ".js",
+        ".jsx",
+        ".mjs",
+        ".cjs",
+        ".ts",
+        ".tsx",
+        ".mts",
+        ".cts"
+      ],
+      "names": [],
+      "markers": [
+        "package.json",
+        "tsconfig.json"
+      ],
+      "layer": "fe",
+      "kind": "code",
+      "ink": 2,
+      "group": "javascript-typescript"
+    },
+    {
+      "id": "jinja",
+      "name": "Jinja",
+      "ext": [
+        ".j2",
+        ".jinja"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "fe",
+      "kind": "tpl",
+      "ink": 7,
+      "group": null
+    },
+    {
+      "id": "json-yaml",
+      "name": "JSON / YAML",
+      "ext": [
+        ".json",
+        ".jsonc",
+        ".yaml",
+        ".yml"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "ops",
+      "kind": "data",
+      "ink": 5,
+      "group": "json-yaml"
+    },
+    {
+      "id": "jsonnet",
+      "name": "Jsonnet",
+      "ext": [
+        ".jsonnet"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "ops",
+      "kind": "data",
+      "ink": 8,
+      "group": null
+    },
+    {
+      "id": "julia",
+      "name": "Julia",
+      "ext": [
+        ".jl"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 7,
+      "group": null
+    },
+    {
+      "id": "jupyter",
+      "name": "Jupyter Notebook",
+      "ext": [
+        ".ipynb"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 5,
+      "group": null
+    },
+    {
+      "id": "kql",
+      "name": "Kusto",
+      "ext": [
+        ".kql"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "ops",
+      "kind": "data",
+      "ink": 8,
+      "group": null
+    },
+    {
+      "id": "latex",
+      "name": "TeX",
+      "ext": [
+        ".tex"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "all",
+      "kind": "docs",
+      "ink": 3,
+      "group": null
+    },
+    {
+      "id": "liquid",
+      "name": "Liquid",
+      "ext": [
+        ".liquid"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "fe",
+      "kind": "tpl",
+      "ink": 1,
+      "group": null
+    },
+    {
+      "id": "lua",
+      "name": "Lua",
+      "ext": [
+        ".lua"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 2,
+      "group": null
+    },
+    {
+      "id": "makefile",
+      "name": "Makefile",
+      "ext": [
+        ".mk"
+      ],
+      "names": [
+        "Makefile",
+        "makefile",
+        "GNUmakefile"
+      ],
+      "markers": [],
+      "layer": "ops",
+      "kind": "build",
+      "ink": 6,
+      "group": null
+    },
+    {
+      "id": "markdown",
+      "name": "Markdown",
+      "ext": [
+        ".md",
+        ".mdx"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "all",
+      "kind": "docs",
+      "ink": 8,
+      "group": "markdown"
+    },
+    {
+      "id": "matlab",
+      "name": "MATLAB",
+      "ext": [
+        ".mat"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 1,
+      "group": null
+    },
+    {
+      "id": "mermaid",
+      "name": "Mermaid",
+      "ext": [
+        ".mmd"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "all",
+      "kind": "docs",
+      "ink": 3,
+      "group": null
+    },
+    {
+      "id": "metal",
+      "name": "Metal",
+      "ext": [
+        ".metal"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "fe",
+      "kind": "shader",
+      "ink": 1,
+      "group": null
+    },
+    {
+      "id": "mojo",
+      "name": "Mojo",
+      "ext": [
+        ".mojo"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 6,
+      "group": null
+    },
+    {
+      "id": "move",
+      "name": "Move",
+      "ext": [
+        ".move"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 2,
+      "group": null
+    },
+    {
+      "id": "nim",
+      "name": "Nim",
+      "ext": [
+        ".nim"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 8,
+      "group": null
+    },
+    {
+      "id": "nix",
+      "name": "Nix",
+      "ext": [
+        ".nix"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "ops",
+      "kind": "build",
+      "ink": 2,
+      "group": null
+    },
+    {
+      "id": "objective-c",
+      "name": "Objective-C",
+      "ext": [
+        ".m",
+        ".mm"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 1,
+      "group": null
+    },
+    {
+      "id": "ocaml",
+      "name": "OCaml",
+      "ext": [
+        ".ml",
+        ".mli"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 4,
+      "group": null
+    },
+    {
+      "id": "odin",
+      "name": "Odin",
+      "ext": [
+        ".odin"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 3,
+      "group": null
+    },
+    {
+      "id": "org",
+      "name": "Org",
+      "ext": [
+        ".org"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "all",
+      "kind": "docs",
+      "ink": 4,
+      "group": null
+    },
+    {
+      "id": "pascal",
+      "name": "Pascal",
+      "ext": [
+        ".pas"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 6,
+      "group": null
+    },
+    {
+      "id": "perl",
+      "name": "Perl",
+      "ext": [
+        ".pl",
+        ".pm"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 2,
+      "group": null
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "ext": [
+        ".php",
+        ".phtml"
+      ],
+      "names": [],
+      "markers": [
+        "composer.json"
+      ],
+      "layer": "be",
+      "kind": "code",
+      "ink": 3,
+      "group": null
+    },
+    {
+      "id": "plantuml",
+      "name": "PlantUML",
+      "ext": [
+        ".puml"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "all",
+      "kind": "docs",
+      "ink": 4,
+      "group": null
+    },
+    {
+      "id": "plsql",
+      "name": "PL/SQL",
+      "ext": [
+        ".pks",
+        ".pkb"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "db",
+      "kind": "code",
+      "ink": 2,
+      "group": null
+    },
+    {
+      "id": "powerquery",
+      "name": "Power Query",
+      "ext": [
+        ".pq"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "ops",
+      "kind": "code",
+      "ink": 7,
+      "group": null
+    },
+    {
+      "id": "powershell",
+      "name": "PowerShell",
+      "ext": [
+        ".ps1",
+        ".psm1",
+        ".psd1"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "ops",
+      "kind": "code",
+      "ink": 6,
+      "group": "powershell"
+    },
+    {
+      "id": "prolog",
+      "name": "Prolog",
+      "ext": [
+        ".pro"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 5,
+      "group": null
+    },
+    {
+      "id": "protobuf",
+      "name": "Protocol Buffer",
+      "ext": [
+        ".proto"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "data",
+      "ink": 6,
+      "group": "configuration"
+    },
+    {
+      "id": "pug",
+      "name": "Pug",
+      "ext": [
+        ".pug"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "fe",
+      "kind": "tpl",
+      "ink": 2,
+      "group": null
+    },
+    {
+      "id": "purescript",
+      "name": "PureScript",
+      "ext": [
+        ".purs"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "fe",
+      "kind": "code",
+      "ink": 6,
+      "group": null
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "ext": [
+        ".py",
+        ".pyi"
+      ],
+      "names": [],
+      "markers": [
+        "pyproject.toml"
+      ],
+      "layer": "be",
+      "kind": "code",
+      "ink": 1,
+      "group": "python"
+    },
+    {
+      "id": "r",
+      "name": "R",
+      "ext": [
+        ".r",
+        ".rmd"
+      ],
+      "names": [],
+      "markers": [
+        "DESCRIPTION"
+      ],
+      "layer": "be",
+      "kind": "code",
+      "ink": 6,
+      "group": null
+    },
+    {
+      "id": "racket",
+      "name": "Racket",
+      "ext": [
+        ".rkt"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 6,
+      "group": null
+    },
+    {
+      "id": "raku",
+      "name": "Raku",
+      "ext": [
+        ".raku"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 8,
+      "group": null
+    },
+    {
+      "id": "rescript",
+      "name": "ReScript",
+      "ext": [
+        ".res"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "fe",
+      "kind": "code",
+      "ink": 7,
+      "group": null
+    },
+    {
+      "id": "rst",
+      "name": "reStructuredText",
+      "ext": [
+        ".rst"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "all",
+      "kind": "docs",
+      "ink": 1,
+      "group": null
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "ext": [
+        ".rb",
+        ".rake",
+        ".gemspec"
+      ],
+      "names": [],
+      "markers": [
+        "Gemfile"
+      ],
+      "layer": "be",
+      "kind": "code",
+      "ink": 8,
+      "group": null
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "ext": [
+        ".rs"
+      ],
+      "names": [],
+      "markers": [
+        "Cargo.toml",
+        "Cargo.lock"
+      ],
+      "layer": "be",
+      "kind": "code",
+      "ink": 1,
+      "group": "rust"
+    },
+    {
+      "id": "sas",
+      "name": "SAS",
+      "ext": [
+        ".sas"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 6,
+      "group": null
+    },
+    {
+      "id": "scala",
+      "name": "Scala",
+      "ext": [
+        ".scala",
+        ".sc"
+      ],
+      "names": [],
+      "markers": [
+        "build.sbt"
+      ],
+      "layer": "be",
+      "kind": "code",
+      "ink": 8,
+      "group": null
+    },
+    {
+      "id": "scheme",
+      "name": "Scheme",
+      "ext": [
+        ".scm"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 7,
+      "group": null
+    },
+    {
+      "id": "smalltalk",
+      "name": "Smalltalk",
+      "ext": [
+        ".st"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 2,
+      "group": null
+    },
+    {
+      "id": "solidity",
+      "name": "Solidity",
+      "ext": [
+        ".sol"
+      ],
+      "names": [],
+      "markers": [
+        "foundry.toml"
+      ],
+      "layer": "be",
+      "kind": "code",
+      "ink": 5,
+      "group": null
+    },
+    {
+      "id": "sparql",
+      "name": "SPARQL",
+      "ext": [
+        ".rq"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "db",
+      "kind": "data",
+      "ink": 4,
+      "group": null
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "ext": [
+        ".sql"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "db",
+      "kind": "code",
+      "ink": 1,
+      "group": "sql"
+    },
+    {
+      "id": "starlark",
+      "name": "Starlark",
+      "ext": [
+        ".bzl",
+        ".star"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "ops",
+      "kind": "build",
+      "ink": 4,
+      "group": null
+    },
+    {
+      "id": "stata",
+      "name": "Stata",
+      "ext": [
+        ".do"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 7,
+      "group": null
+    },
+    {
+      "id": "svelte",
+      "name": "Svelte",
+      "ext": [
+        ".svelte"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "fe",
+      "kind": "code",
+      "ink": 3,
+      "group": null
+    },
+    {
+      "id": "swift",
+      "name": "Swift",
+      "ext": [
+        ".swift"
+      ],
+      "names": [],
+      "markers": [
+        "Package.swift"
+      ],
+      "layer": "fe",
+      "kind": "code",
+      "ink": 1,
+      "group": null
+    },
+    {
+      "id": "tcl",
+      "name": "Tcl",
+      "ext": [
+        ".tcl"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 6,
+      "group": null
+    },
+    {
+      "id": "terraform",
+      "name": "Terraform",
+      "ext": [
+        ".tf",
+        ".tfvars"
+      ],
+      "names": [],
+      "markers": [
+        ".terraform.lock.hcl"
+      ],
+      "layer": "ops",
+      "kind": "build",
+      "ink": 3,
+      "group": "terraform"
+    },
+    {
+      "id": "thrift",
+      "name": "Thrift",
+      "ext": [
+        ".thrift"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "data",
+      "ink": 7,
+      "group": null
+    },
+    {
+      "id": "toml",
+      "name": "TOML",
+      "ext": [
+        ".toml"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "all",
+      "kind": "data",
+      "ink": 6,
+      "group": null
+    },
+    {
+      "id": "twig",
+      "name": "Twig",
+      "ext": [
+        ".twig"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "fe",
+      "kind": "tpl",
+      "ink": 4,
+      "group": null
+    },
+    {
+      "id": "v",
+      "name": "V",
+      "ext": [
+        ".v"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 2,
+      "group": null
+    },
+    {
+      "id": "verilog",
+      "name": "Verilog",
+      "ext": [
+        ".sv",
+        ".vh"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 3,
+      "group": null
+    },
+    {
+      "id": "vhdl",
+      "name": "VHDL",
+      "ext": [
+        ".vhd"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 4,
+      "group": null
+    },
+    {
+      "id": "vim",
+      "name": "Vim Script",
+      "ext": [
+        ".vim"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 2,
+      "group": null
+    },
+    {
+      "id": "vue",
+      "name": "Vue",
+      "ext": [
+        ".vue"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "fe",
+      "kind": "code",
+      "ink": 2,
+      "group": null
+    },
+    {
+      "id": "vyper",
+      "name": "Vyper",
+      "ext": [
+        ".vy"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 4,
+      "group": null
+    },
+    {
+      "id": "wasm",
+      "name": "WebAssembly",
+      "ext": [
+        ".wat"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "data",
+      "ink": 5,
+      "group": null
+    },
+    {
+      "id": "web",
+      "name": "HTML / CSS / SCSS",
+      "ext": [
+        ".html",
+        ".htm",
+        ".css",
+        ".scss",
+        ".sass",
+        ".less"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "fe",
+      "kind": "code",
+      "ink": 4,
+      "group": "web"
+    },
+    {
+      "id": "wgsl",
+      "name": "WGSL",
+      "ext": [
+        ".wgsl"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "fe",
+      "kind": "shader",
+      "ink": 7,
+      "group": null
+    },
+    {
+      "id": "xliff",
+      "name": "XLIFF",
+      "ext": [
+        ".xlf"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "all",
+      "kind": "data",
+      "ink": 6,
+      "group": "xml"
+    },
+    {
+      "id": "xml",
+      "name": "XML",
+      "ext": [
+        ".xml",
+        ".xsd",
+        ".xsl",
+        ".xslt",
+        ".xlf",
+        ".xliff"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "all",
+      "kind": "data",
+      "ink": 7,
+      "group": "xml"
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "ext": [
+        ".zig"
+      ],
+      "names": [],
+      "markers": [],
+      "layer": "be",
+      "kind": "code",
+      "ink": 1,
+      "group": null
+    }
+  ]
+}
